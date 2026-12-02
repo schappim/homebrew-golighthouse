@@ -12,6 +12,9 @@ machine.
 # Add the tap
 brew tap schappim/golighthouse
 
+# Newer Homebrew asks you to trust third-party taps
+brew trust schappim/golighthouse
+
 # Install golighthouse
 brew install golighthouse
 
