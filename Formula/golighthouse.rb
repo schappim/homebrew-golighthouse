@@ -1,8 +1,8 @@
 class Golighthouse < Formula
   desc "Lighthouse on every page of a site, plus AI agent-readiness checks"
   homepage "https://github.com/schappim/golighthouse"
-  url "https://github.com/schappim/golighthouse/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "68a5e6aca344b7cd84f38a743190d7a835d19255fad972792eb794413ba79f24"
+  url "https://github.com/schappim/golighthouse/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "8dce1a1c5fd2280c90aa2f27ae6e637d27033d9b8839733c3bf4f314f616a6ea"
   license "MIT"
   head "https://github.com/schappim/golighthouse.git", branch: "main"
 
