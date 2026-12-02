@@ -1,8 +1,9 @@
 # Homebrew Tap for golighthouse
 
 The Homebrew tap for [golighthouse](https://github.com/schappim/golighthouse),
-a single Go binary that runs Lighthouse on every page of a website and every
-AI agent-readiness check of Cloudflare's
+a single Go binary that runs Lighthouse on every page of a website, a
+technical SEO site audit (the issues of Semrush's Site Audit that can be
+measured from the site itself), and every AI agent-readiness check of Cloudflare's
 [Is Your Site Agent-Ready?](https://isitagentready.com) scanner, from your own
 machine.
 
@@ -33,6 +34,10 @@ its cache on first use. `golighthouse doctor` shows what it will use.
 golighthouse agent example.com
 golighthouse agent example.com --prompt             # fix list for a coding agent
 golighthouse agent example.com --only dnsAid        # re-check after a fix
+
+# Technical SEO audit of every page: errors, warnings and notices
+golighthouse audit example.com
+golighthouse audit example.com --prompt             # fix list for a coding agent
 
 # Lighthouse on every page found in the sitemap (or by following links)
 golighthouse lighthouse example.com
