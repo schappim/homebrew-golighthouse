@@ -2,8 +2,7 @@
 
 The Homebrew tap for [golighthouse](https://github.com/schappim/golighthouse),
 a single Go binary that runs Lighthouse on every page of a website, a
-technical SEO site audit (the issues of Semrush's Site Audit that can be
-measured from the site itself), and every AI agent-readiness check of Cloudflare's
+technical SEO site audit, and every AI agent-readiness check of Cloudflare's
 [Is Your Site Agent-Ready?](https://isitagentready.com) scanner, from your own
 machine.
 
